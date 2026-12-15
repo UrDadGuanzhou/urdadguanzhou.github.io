@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 660" role="img" aria-labelledby="title desc">
+  <title id="title">手掌静态备用示意</title>
+  <desc id="desc">浅米色的掌侧手部解剖教学插画，并标有中指后两个指节、食指近节与中节上的 A2、A4 滑车，以及中指根部下方接近 A1 的局部掌心区域。</desc>
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2=".82" y2="1">
+      <stop offset="0" stop-color="#f1d7c4"/>
+      <stop offset=".52" stop-color="#ddb9a1"/>
+      <stop offset="1" stop-color="#c89f86"/>
+    </linearGradient>
+    <radialGradient id="zone">
+      <stop offset="0" stop-color="#e05a47" stop-opacity=".72"/>
+      <stop offset=".68" stop-color="#e05a47" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#e05a47" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#274a39" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <path fill="url(#skin)" stroke="#ad806a" stroke-width="4" stroke-linejoin="round" filter="url(#shadow)"
+    d="M185 618c2-43-3-74-22-104l-84-132c-16-26-8-55 14-67 20-11 40-3 56 15l43 49-15-191c-2-29 15-50 39-52 25-1 42 18 44 45l8 115 2-210c0-31 19-53 45-53 27 0 46 23 44 54l-9 207 19-177c3-29 23-48 48-45 25 3 40 26 36 55l-24 184 23-123c5-27 26-43 49-38 24 5 37 29 31 56l-38 176c-9 45-27 83-57 115l-42 45c-20 22-29 49-27 81z"/>
+  <g fill="none" stroke="#9d725f" stroke-linecap="round" opacity=".43">
+    <path d="M193 385c43-26 93-28 145-7" stroke-width="5"/>
+    <path d="M180 444c48-24 103-24 154-1" stroke-width="5"/>
+    <path d="M213 506c19-39 28-77 25-114" stroke-width="4"/>
+    <path d="M276 300c20 5 42 5 65 0M268 250c25 5 51 5 76-1" stroke-width="3"/>
+    <path d="M366 304c16 5 32 5 48 0M375 251c14 4 28 4 42 0" stroke-width="3"/>
+    <path d="M197 297c18 5 37 5 56 0M193 247c19 4 39 4 60 0" stroke-width="3"/>
+  </g>
+  <circle cx="210" cy="258" r="22" fill="#e05a47" fill-opacity=".84"/>
+  <circle cx="220" cy="332" r="22" fill="#e05a47" fill-opacity=".84"/>
+  <g fill="#fff" font-family="system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle">
+    <text x="210" y="263">A4</text>
+    <text x="220" y="337">A2</text>
+  </g>
+  <ellipse cx="315" cy="195" rx="29" ry="19" fill="url(#zone)"/>
+  <ellipse cx="312" cy="270" rx="31" ry="21" fill="url(#zone)"/>
+  <ellipse cx="304" cy="338" rx="42" ry="23" fill="url(#zone)"/>
+</svg>
